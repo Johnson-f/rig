@@ -74,6 +74,7 @@
 //! - Moonshot
 //! - Ollama
 //! - Openai
+//! - OpenPipe
 //! - OpenRouter
 //! - Perplexity
 //! - Together

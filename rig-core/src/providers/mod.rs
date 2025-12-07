@@ -59,6 +59,7 @@ pub mod mistral;
 pub mod moonshot;
 pub mod ollama;
 pub mod openai;
+pub mod openpipe;
 pub mod openrouter;
 pub mod perplexity;
 pub mod together;
